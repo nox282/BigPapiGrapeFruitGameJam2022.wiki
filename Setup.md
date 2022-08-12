@@ -14,8 +14,8 @@ SourceTree is a version control software that allows multiple people to collabor
 * Click the Clone option
 ![image](https://user-images.githubusercontent.com/15066670/184287787-e09f45d6-7af8-4ae2-8659-f5300da1be39.png)
 * Fill out the form as follow
-  * 1. the remote url: [https://github.com/nox282/BigPapiGrapeFruitGameJam2022](https://github.com/nox282/BigPapiGrapeFruitGameJam2022)
-  * 2. Click browse and select the folder you want to clone your project in
+  * 1 the remote url: [https://github.com/nox282/BigPapiGrapeFruitGameJam2022](https://github.com/nox282/BigPapiGrapeFruitGameJam2022)
+  * 2 Click browse and select the folder you want to clone your project in
 ![image](https://user-images.githubusercontent.com/15066670/184287941-a761cdbb-0cff-4553-ba5c-e86879d6708c.png)
 * This is the result:
 ![image](https://user-images.githubusercontent.com/15066670/184288089-6d9afb02-a312-47c0-8958-ee7aade181a2.png)
