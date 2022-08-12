@@ -4,7 +4,7 @@
 * Once it is done, ask Nox or Locrien to be added as a collaborator on the project.
 
 # SourceTree
-SourceTree is a version control software that allow multiple people to collaborate on the same remote project repository.
+SourceTree is a version control software that allows multiple people to collaborate on the same remote project repository.
 
 ## Setup SourceTree
 * Download Sourcetree and install Sourcetree. https://www.sourcetreeapp.com/
@@ -26,13 +26,13 @@ SourceTree is a version control software that allow multiple people to collabora
 
 # Unity
 ## Download and install the correct version of Unity
-* Download the Unity Hub. https://unity3d.com/get-unity/download
+* Download and install the Unity Hub. [https://unity3d.com/get-unity/download](https://unity3d.com/get-unity/download)
 * In the Installs tab, click on the following
 ![image](https://user-images.githubusercontent.com/15066670/184288600-2f3c4b8b-51df-4ba6-bf57-4e271e512213.png)
 * Select the 2021.3.8f1 version and click install (this will take a few minutes)
 ![image](https://user-images.githubusercontent.com/15066670/184288673-371c49bb-cec8-410a-86aa-e5fc6800c6af.png)
 
-## Add the existing project Game Jam project
+## Add your Game Jam project
 * In the Projects tab, click the drop down Open menu, and select "Add project from disk"
 ![image](https://user-images.githubusercontent.com/15066670/184288815-c2e7fc9b-1da4-4654-a1b6-2bf778f8aa46.png)
 * Find the folder in which you cloned the project, and select the GrapeFruit sub folder (this is the actual Unity Project)
